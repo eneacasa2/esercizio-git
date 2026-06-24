@@ -1,0 +1,4 @@
+﻿latte
+pane
+uova
+pomodori
