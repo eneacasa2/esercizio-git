@@ -2,4 +2,4 @@
 pane
 uova
 pomodori
-cioccolato
+insalata
