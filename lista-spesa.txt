@@ -4,3 +4,4 @@ uova
 pomodori
 insalata
 mele
+banane
